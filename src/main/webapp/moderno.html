@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html moderno - Introducción</title>
+</head>
+<body>
+    <!-- Usar Figcaption -->
+    <figure>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/ff/05/8b/visita-obrigatoria-para.jpg?w=1400&h=1400&s=1" alt="Imagen de prueba" width="30%">
+        <figcaption>Figura 1: Fotorograía de preuba</figcaption>
+    </figure>
+
+    <!-- Se utiliza para imagenes responsivas y permite defini distintas versiones con base al atamaño de la pantalla-->
+    <picture>
+        <source srcset="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/57/8a/a2/copacabana.jpg?w=900&h=500&s=1" media="(min-width: 768px)">
+        <source srcset="https://www.executivelounges.com/media/2191/rio-de-janeiro.jpg?v637037943420000000" media="(max-width: 768px)">
+
+        <img src="https://www.executivelounges.com/media/2191/rio-de-janeiro.jpg?v637037943420000000" alt="Imagen de prueba con source">
+
+    </picture>
+
+    <!-- SVG es un vectorial -->
+    <svg> 
+        <circle cx="60" cy="60" r="50" stroke="black" stroke-width="2" fill="lightblue"></circle>
+    </svg>
+
+    <!-- datalist : listar una lista de sugerencias -->
+     <label>
+        Lenguaje Favorito
+        <input list="languages">
+     </label>
+
+     <datalist id="languages">
+        <option value="Java"></option>
+        <option value="JS"></option>
+        <option value="C"></option>
+        <option value="Python"></option>
+     </datalist>
+
+     <!-- Contenido desplegable -->
+      <details>
+        <summary>¿Qué es HTML secmántico?</summary>
+        <p>
+            Es el uso de etiquetas que describen el significado del contenido y no solo su apariencia
+        </p>
+      </details>
+
+      <!-- Sirve para cargar videos -->
+      <video autoplay muted loop poster="">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        <track kind="subtitles"></track>
+      </video>
+
+      <audio src="https://www.w3schools.com/html/horse.mp3" controls>
+    </audio>
+
+    <iframe src="https://yeezy.com/?srsltid=AfmBOoqY00gPR8bKLZM6EhysvP9fJxQg9OhJ4-FnFCuC7WUGIsDQWxbR" width="560" height="315" frameborder="0"></iframe>
+
+    <button onclick="abrirModal()"> Abrir modal</button>
+
+      <dialog id="miDIalogo">
+            <p>Este es mi dialogo html nativo</p>
+            <button onclick="cerrarModal()">Cerrar</button>
+    </dialog>
+
+      <script src="">
+            function abrirModal() {
+                document.getElementById("miDIalogo").showModal();
+            }
+
+            function cerrarrModal() {
+                document.getElementById("miDIalogo").close();
+            }
+
+      </script>
+</body>
+</html>
